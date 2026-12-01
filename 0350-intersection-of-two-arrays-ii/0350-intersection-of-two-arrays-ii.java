@@ -17,6 +17,12 @@ class Solution {
 
             }
         }
-        return list.stream().mapToInt(Integer::intValue).toArray();
+        int[] result = new int[list.size()];
+        int i = 0;
+
+        for (int val : list) {
+            result[i++] = val;
+        }
+        return result;
     }
 }
