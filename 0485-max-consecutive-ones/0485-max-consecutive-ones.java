@@ -5,9 +5,9 @@ class Solution {
         for(int i =0; i < nums.length; i++){
             if(nums[i] == 0){
                 cones = 0;
-            }else{
-                cones++;
+                continue;
             }
+            cones++;
             max = Math.max(max,cones);
         }
         return max;
