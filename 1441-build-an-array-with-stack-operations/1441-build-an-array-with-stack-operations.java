@@ -6,10 +6,8 @@ class Solution {
         int len = target.length;
         for(int i = 1; i < n+1; i++){
             if(idx == target.length) return list;
-                 stack.push(target[idx]);
                  list.add("Push");
-            if(!stack.isEmpty() && i != target[idx]){
-                stack.pop();
+            if( i != target[idx]){
                  list.add("Pop");
             }else{
                 idx++;
