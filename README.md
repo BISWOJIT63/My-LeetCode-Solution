@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0134-gas-station](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0137-single-number-ii) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0189-rotate-array) |
@@ -381,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0084-largest-rectangle-in-histogram) |
 | [0094-binary-tree-inorder-traversal](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0225-implement-stack-using-queues) |
@@ -525,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0070-climbing-stairs) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0258-add-digits) |
