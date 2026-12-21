@@ -10,9 +10,7 @@ class Solution {
         if(st > n){
             return;
         }
-        if(!ans.contains(list)){
             ans.add(new ArrayList<>(list));
-        }
         for(int i = st; i < n; i++){
             list.add(nums[i]);
             backtrack(i+1,nums,n,list);
