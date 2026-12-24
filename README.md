@@ -574,6 +574,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0973-k-closest-points-to-origin) |
@@ -861,4 +862,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0052-n-queens-ii](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0052-n-queens-ii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
