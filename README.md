@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/2073-time-needed-to-buy-tickets) |
 | [2104-sum-of-subarray-ranges](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/2104-sum-of-subarray-ranges) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -240,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/1932-merge-bsts-to-create-single-bst) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2295-replace-elements-in-an-array](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/2295-replace-elements-in-an-array) |
 | [2932-maximum-strong-pair-xor-i](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/2932-maximum-strong-pair-xor-i) |
@@ -272,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/2021-remove-all-occurrences-of-a-substring) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -615,6 +618,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/0387-first-unique-character-in-a-string) |
 | [1267-count-servers-that-communicate](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/1267-count-servers-that-communicate) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/BISWOJIT63/My-LeetCode-Solution/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Recursion
 |  |
 | ------- |
